@@ -1,0 +1,5 @@
+Category,Growth_Slope_PSF_per_Month,Intercept,Sample_Size
+2km+,0.306,-41.46,961
+0-0.5km,0.0634,45.15,44471
+0.5-1km,-0.0337,-40.81,34652
+1-2km,-0.2058,-42.6,11492
